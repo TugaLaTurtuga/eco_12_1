@@ -18,6 +18,10 @@
     font-display: swap;
 }
 
+* {
+    font-size: 16px;
+}
+
 body {
 	background: black;
 	color: white;
@@ -198,7 +202,7 @@ textarea {
     border-collapse: collapse;
     white-space: nowrap;
 
-    font-size: 13px;
+    font-size: 15px;
 }
 
 #sheet-container td,
@@ -245,7 +249,7 @@ textarea {
     color: #888;
     border: 1px solid #333;
     padding: 8px 10px;
-    font-size: 11px;
+    font-size: 18px;
     text-transform: uppercase;
     letter-spacing: 0.5px;
     cursor: pointer;
@@ -281,7 +285,7 @@ textarea {
 }
 
 .organizer-title {
-    font-size: 13px;
+    font-size: 14px;
     font-weight: bold;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -295,7 +299,7 @@ textarea {
 }
 
 .organizer-label {
-    font-size: 11px;
+    font-size: 16px;
     color: #888;
     text-transform: uppercase;
     letter-spacing: 0.5px;
@@ -312,7 +316,7 @@ textarea {
     color: #ddd;
     border: 1px solid #333;
     padding: 8px 10px;
-    font-size: 12px;
+    font-size: 18px;
     cursor: pointer;
     text-align: left;
     transition: all 0.15s ease;
@@ -338,7 +342,7 @@ textarea {
 }
 
 .organizer-status {
-    font-size: 11px;
+    font-size: 14px;
     line-height: 1.4;
     color: #777;
     background: #111;
@@ -358,7 +362,7 @@ textarea {
     color: #888;
     border: 1px solid #333;
     padding: 7px 10px;
-    font-size: 11px;
+    font-size: 14px;
     cursor: pointer;
     text-align: center;
     margin-top: auto;
@@ -379,7 +383,7 @@ textarea {
     display: flex;
     flex-direction: column;
     gap: 3px;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .calc-table-label {
@@ -392,7 +396,7 @@ textarea {
 .calc-table-name {
     color: #4af;
     word-break: break-word;
-    font-size: 11px;
+    font-size: 14px;
     line-height: 1.3;
 }
 
@@ -403,7 +407,7 @@ textarea {
 }
 
 .calc-label {
-    font-size: 11px;
+    font-size: 14px;
     color: #888;
     text-transform: uppercase;
     letter-spacing: 0.5px;
@@ -421,7 +425,7 @@ textarea {
     border: 1px solid #333;
     color: #fff;
     padding: 8px 10px;
-    font-size: 13px;
+    font-size: 16px;
     font-family: inherit;
     box-sizing: border-box;
     border-radius: 0;
@@ -477,7 +481,7 @@ textarea {
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 11px;
+    font-size: 14px;
     color: #ccc;
     cursor: pointer;
     user-select: none;
@@ -544,7 +548,7 @@ textarea {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .calc-row-label {
@@ -585,7 +589,7 @@ textarea {
 }
 
 .calc-result-label {
-    font-size: 11px;
+    font-size: 14px;
     font-weight: bold;
     color: #4af;
     text-transform: uppercase;

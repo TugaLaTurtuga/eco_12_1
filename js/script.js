@@ -771,7 +771,6 @@ function setWindowOpen(isOpen) {
             // 3. IRS: Fórmula a aplicar: Remuneração x Taxa - Parcela a abater - Parcela adicional a abater x nº dependentes
             const irsResult = computeIRS(grossSalary, dependents);
             const irs = irsResult.irs;
-            const effectiveRate = grossSalary > 0 ? (irs / grossSalary) * 100 : 0;
 
             // 4. Totals
             const totalDeductions = tsu + irs + union;
