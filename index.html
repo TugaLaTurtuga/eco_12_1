@@ -36,6 +36,14 @@
 
             <div class="sheet-parent">
                 <div id="sheet-container"></div>
+                <div
+                    class="sheet-resizer"
+                    id="sheet-resizer"
+                    role="separator"
+                    aria-orientation="vertical"
+                    aria-label="Redimensionar painel"
+                    tabindex="0"
+                ></div>
                 <div id="sheet-organizer">
                     <div class="changer">
                         <button type="button" class="changer-btn active" id="btn-show-organizer">Tabela</button>
@@ -81,10 +89,6 @@
                                 <button type="button" class="organizer-btn" data-value="sem_deficiencia">Sem deficiência</button>
                                 <button type="button" class="organizer-btn" data-value="com_deficiencia">Pessoa com deficiência</button>
                             </div>
-                        </div>
-
-                        <div class="organizer-status" id="organizer-status">
-                            Selecione as opções para focar na tabela.
                         </div>
 
                         <button type="button" class="organizer-reset-btn" id="organizer-reset">Limpar seleção</button>
@@ -133,16 +137,16 @@
                                 <span class="calc-row-label">Seg. Social (TSU 11%):</span>
                                 <span class="calc-row-value calc-deduction" id="res-tsu">- 165,00 €</span>
                             </div>
+                            <div class="calc-row" id="calc-row-union" style="display: none;">
+                                <span class="calc-row-label">Sindicato (1%):</span>
+                                <span class="calc-row-value calc-deduction" id="res-union">- 15,00 €</span>
+                            </div>
                             <div class="calc-row">
                                 <span class="calc-row-label">Retenção IRS:</span>
                                 <span class="calc-row-value calc-deduction" id="res-irs">- 0,00 €</span>
                             </div>
                             <div class="calc-row calc-subtext" id="res-irs-formula">
                                 <span id="res-irs-formula-text">Fórmula: Remuneração x Taxa - Parcela a abater - Parcela adicional x dependentes</span>
-                            </div>
-                            <div class="calc-row" id="calc-row-union" style="display: none;">
-                                <span class="calc-row-label">Sindicato (1%):</span>
-                                <span class="calc-row-value calc-deduction" id="res-union">- 15,00 €</span>
                             </div>
                             <div class="calc-divider"></div>
                             <div class="calc-row">
@@ -161,6 +165,7 @@
     </div>
 
     <script src="js/script.js"></script>
+    <script src="js/resizer.js"></script>
 
 </body>
 </html>

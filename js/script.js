@@ -56,6 +56,11 @@ function setWindowOpen(isOpen) {
                 const sheetName = workbook.SheetNames[0];
                 const worksheet = workbook.Sheets[sheetName];
                 sheetContainer.innerHTML = XLSX.utils.sheet_to_html(worksheet, { editable: false });
+                sheetContainer.querySelectorAll('td').forEach(td => {
+                    if (td.textContent.trim() === '#VALUE!') {
+                        td.classList.add("VALUE");
+                    }
+                });
                 headerDiv.textContent = `${year} — ${sheetName}`;
                 applySheetOrganizer();
                 updateCalculatorTableInfo();
@@ -781,7 +786,7 @@ function setWindowOpen(isOpen) {
             if (resTsuEl) resTsuEl.textContent = `- ${formatEUR(tsu)}`;
             if (resIrsEl) resIrsEl.textContent = `- ${formatEUR(irs)}`;
             if (resIrsFormulaTextEl) {
-                resIrsFormulaTextEl.textContent = `Fórmula: ${irsResult.formulaText || ""}`;
+                resIrsFormulaTextEl.textContent = `${irsResult.formulaText || ""}`;
             }
 
             if (calcRowUnionEl) {
