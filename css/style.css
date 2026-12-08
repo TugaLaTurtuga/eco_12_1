@@ -96,16 +96,29 @@ textarea {
     display: none;
 }
 
+* {
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+*:hover {
+    transition: background-color 0.0s ease, border-color 0.0s ease, color 0.0s ease;
+}
+
 .sidebar {
-    position: absolute;
-    left: 0;
-    top: 0;
-    min-width: 200px;
-    width: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    gap: 12px;
+    padding: 16px;
+    width: 80wv;
     height: 100vh;
-    border-right: solid var(--color-gray-400) 1px;
+    box-sizing: border-box;
     overflow-y: auto;
-    overflow-x: hidden;
+}
+
+.sidebar > * {
+    flex: 0 1 140px;
 }
 
 body.window-open #sidebar {
@@ -113,10 +126,14 @@ body.window-open #sidebar {
 }
 
 .year-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    border-top: 1px solid var(--color-gray-400);
-    border-bottom: 1px solid var(--color-gray-400);
-    padding: 10px 15px;
+    background: var(--color-surface-1);
+    border: 1px solid var(--color-gray-400);
+    padding: 20px 15px;
+    font-size: var(--font-size-large);
     cursor: pointer;
     user-select: none;
 }
@@ -124,7 +141,8 @@ body.window-open #sidebar {
 .year-button:hover,
 .year-button:focus,
 .year-button:focus-visible {
-    background: var(--color-gray-200);
+    background: var(--color-blue-surface);
+    border-color: var(--color-blue);
 }
 
 .xlsx-viewer {
@@ -138,7 +156,6 @@ body.window-open #sidebar {
     background: var(--bg);
     color: var(--color);
     z-index: 1000;
-    min-width: 320px;
     min-height: 200px;
     box-sizing: border-box;
 }
@@ -184,7 +201,6 @@ body.window-open #sidebar {
     display: flex;
     flex-direction: column;
     flex: 1;
-    min-width: 0;
     min-height: 0;
     overflow: hidden;
 }
@@ -201,14 +217,11 @@ body.window-open #sidebar {
     display: flex;
     flex-direction: row;
     flex: 1;
-    min-height: 0;
-    min-width: 0;
     overflow: hidden;
 }
 
 #sheet-container {
     flex: 1;
-    min-width: 20vw;
     height: 100%;
     overflow: auto;
 }
@@ -266,8 +279,6 @@ body.resizing-panels {
 
 #sheet-organizer {
     width: 40vw;
-    min-width: 20vw;
-    max-width: calc(100% - 20vw);
     height: 100%;
     overflow-y: auto;
     background: var(--color-surface-3);

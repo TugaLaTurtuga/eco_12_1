@@ -7,7 +7,7 @@
         return;
     }
 
-    const MIN_VW = 5;
+    const MIN_VW = 0;
     const DEFAULT_VW = 40;
     let isDragging = false;
 
@@ -22,7 +22,7 @@
     }
 
     function setOrganizerWidthVw(vw) {
-        sheetOrganizer.style.width = `${vw.toFixed(3)}vw`;
+        sheetOrganizer.style = `width: ${vw.toFixed(3)}vw !important;`;
     }
 
     function onPointerMove(event) {
