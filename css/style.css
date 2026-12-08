@@ -565,7 +565,7 @@ body.resizing-panels {
     flex-direction: column;
     gap: 6px;
     background: var(--color-surface-2);
-    border: 1px dashed var(--color-gray-700);
+    border: 2px dashed var(--color-gray-400);
     padding: 10px;
     margin-top: 2px;
 }
@@ -605,9 +605,9 @@ body.resizing-panels {
 }
 
 .calc-result-box {
-    background: var(--accent-1-surface);
-    border: 1px solid var(--color-blue);
-    padding: 9px 10px;
+    background: var(--color-blue-surface);
+    border: 2px dashed color-mix(in oklab, var(--color-blue) 40%, var(--color-blue-light));
+    padding: 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
