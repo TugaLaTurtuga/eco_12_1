@@ -65,9 +65,9 @@
     --accent-1-contrast: #ffffff;
     --accent-danger: var(--color-red);
 
-    --font-size-small: 14px;
-    --font-size-medium: 16px;
-    --font-size-large: 18px;
+    --font-size-small: 16px;
+    --font-size-medium: 18px;
+    --font-size-large: 20px;
     --font-size-xlarge: 24px;
 }
 
@@ -78,6 +78,7 @@ body {
     padding: 0;
     overflow: hidden;
     font-family: "AdwaitaMono Nerd Font", monospace;
+    font-weight: 800;
 }
 
 button,
